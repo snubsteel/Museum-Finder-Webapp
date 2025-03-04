@@ -79,7 +79,7 @@ node server.js
 
 ## Repository Rules
 ✅ No direct pushes to `main` (must use PRs).  
-✅ At least **2 approvals** are required before merging a PR.  
+✅ At least **1 approval** is required before merging a PR.  
 ✅ Stale PR approvals are dismissed if new commits are added.  
 ✅ Force pushes and branch deletions are disabled.
 
