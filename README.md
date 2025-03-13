@@ -1,93 +1,100 @@
-# Museum Finder Web Application
+Museum Finder Web Application
 
-## Overview
-The **Museum Finder Web Application** is a dynamic, database-backed web application that allows users to search for museums by name, location, and category. It provides an interactive map and detailed museum information, including addresses, contact details, and featured exhibits.
+Overview
 
-## Features
-- 🔍 **Search Functionality**: Find museums by name, category, or location.
-- 🗺 **Interactive Map**: Displays museums on a map using Google Maps API.
-- 📋 **Museum Details**: Includes name, location, opening hours, contact info, and highlights.
-- 🏛 **Database Integration**: Stores museum data in a MySQL database.
-- 📱 **Responsive Design**: Works across different devices and browsers.
+The Museum Finder Web Application is a dynamic, database-backed web application that allows users to search for museums by name, location, and category. It provides an interactive map and detailed museum information, including addresses, contact details, and featured exhibits.
 
-## Tech Stack
-- **Frontend**: HTML, CSS, JavaScript
-- **Backend**: Node.js (Express) / PHP
-- **Database**: MySQL
-- **API**: Google Maps API
+Features
 
-## Repository Structure
-```
+🔍 Search Functionality: Find museums by name, category, or location.
+
+🗺 Interactive Map: Displays museums on a map using Google Maps API or Leaflet.js.
+
+📋 Museum Details: Includes name, location, opening hours, contact info, and highlights.
+
+🏛 Database Integration: Stores museum data in a MySQL database.
+
+📱 Responsive Design: Works across different devices and browsers.
+
+⚡ AJAX & XML: Enhances interactivity for a seamless user experience.
+
+Tech Stack
+
+Frontend: HTML, CSS, JavaScript
+
+Backend: PHP
+
+Database: MySQL
+
+API: Google Maps API or Leaflet.js
+
+Interactivity: AJAX & XML
+
+Repository Structure
+
 museum-finder-webapp/
 │── frontend/          # UI development (HTML, CSS, JavaScript)
-│── backend/           # Server-side logic (Node.js/PHP, API endpoints)
-│── database/          # Database schemas and queries (MySQL)
+│── backend/           # Server-side logic (PHP, API endpoints)
+│── database/          # Database schemas, queries, and config files
+│── assets/            # Images, videos, and other resources
 │── docs/              # Documentation, diagrams, and reports
+│── index.html         # Main entry point of the website
 │── README.md          # Project documentation
 │── .gitignore         # Ignored files for version control
-```
 
-## Getting Started
-### Clone the Repository
-```sh
+Getting Started
+
+Clone the Repository
+
 git clone https://github.com/YOUR_GITHUB_USERNAME/museum-finder-webapp.git
 cd museum-finder-webapp
-```
 
-### Setup Instructions
-#### If Using Node.js (Express)
-```sh
-cd backend
-npm install
-node server.js
-```
+Setup Instructions
 
-#### If Using PHP
+Backend Setup (PHP & MySQL)
+
 1. Install XAMPP (or any PHP server).
 2. Move the `backend/` folder to `htdocs/`.
 3. Start Apache & MySQL via XAMPP.
-4. Access API at `http://localhost/museum-finder-webapp/backend/index.php`.
+4. Import the schema from `database/schema.sql` into MySQL.
+5. Update `backend/config.php` with your database credentials.
+6. Access the API at `http://localhost/museum-finder-webapp/backend/index.php`.
 
-#### Database Setup (MySQL)
-1. Create a database called `museum_finder`.
-2. Import the schema from `database/schema.sql`.
-3. Update `.env` or `config.php` with database credentials.
+Frontend Setup
 
-## Contribution Workflow
-### Branching Strategy
-- `main` → Protected branch, all changes must go through Pull Requests (PRs).
-- `frontend` → UI development.
-- `backend` → API & server-side logic.
-- `database` → Database structure & queries.
-- `feature-xyz` → New features or bug fixes.
+Simply open index.html in a browser or serve it using a local development server.
 
-### How to Contribute
-1. Create a new branch:
-   ```sh
-   git checkout -b feature-your-task
-   ```
-2. Make changes and commit:
-   ```sh
-   git add .
-   git commit -m "Description of changes"
-   ```
-3. Push your branch:
-   ```sh
-   git push origin feature-your-task
-   ```
-4. Open a **Pull Request** (PR) on GitHub.
+Contribution Workflow
 
-## Repository Rules
-✅ No direct pushes to `main` (must use PRs).  
-✅ At least **1 approval** is required before merging a PR.  
-✅ Stale PR approvals are dismissed if new commits are added.  
-✅ Force pushes and branch deletions are disabled.
+Branching Strategy
 
-## Next Steps
-- [ ] Backend: Implement API endpoints for museum search and filtering.
-- [ ] Frontend: Develop UI and integrate API.
-- [ ] Database: Finalize schema and seed data.
+main → Protected branch, all changes must go through Pull Requests (PRs).
 
----
-🚀 Let's build an amazing project together! Reach out for any questions. Happy coding! 🎨🏛
+frontend → UI development.
 
+backend → API & server-side logic.
+
+database → Database structure & queries.
+
+feature-xyz → New features or bug fixes.
+
+How to Contribute
+
+Create a new branch:
+
+git checkout -b feature-your-task
+
+Make changes and commit:
+
+git add .
+git commit -m "Description of changes"
+
+Push your branch:
+
+git push origin feature-your-task
+
+Open a Pull Request (PR) on GitHub.
+
+Repository Rules
+
+✅ No direct pushes to main (must use PRs).✅ At least 1 approval is required before merging a PR.✅ Stale PR approvals are dismissed if new commits are added.✅ Force pushes and branch deletions are disabled.
