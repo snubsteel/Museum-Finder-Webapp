@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/x-icon" href="bx-search-alt.svg">
+  <title>Museum Finder</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>MUSEUM FINDER</h1><br>
+<div class="search">
+  <input type="text" id="search-bar" placeholder="Type museum name">
+  <select id="category">
+    <option value="">Select category</option>
+    <option value="art">Art</option>
+    <option value="history">History</option>
+    <option value="science">Science</option>
+    <option value="childrens">Children's</option>
+
+    <!-- Add more categories here -->
+  </select>
+  <input type="text" id="location" placeholder="Type location">
+  <button id="search-button">Search</button>
+</div><br>
+  <ul id="results-list"></ul>
+  <script src="search.js"></script>
+
+</body>
+</html>
