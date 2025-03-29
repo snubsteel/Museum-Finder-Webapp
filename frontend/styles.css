@@ -1,0 +1,287 @@
+body {
+    font-family:Arial, Helvetica, sans-serif;
+    text-align: center;
+    background-image: url(Museum-of-Fine-Arts.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 1000px;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    border: 5px solid #e6c08c;
+    color: #e6c08c;
+    display: inline-block;
+    padding: 10px;
+    font-size: 100px;
+}
+
+.search {
+    background-color:#e6c08c;
+    border-radius: 10px;
+    display: inline-block;
+    padding: 20px;
+}
+
+.search input, .search select {
+    width: 250px;
+    height: 30px;
+    font-size: 20px;
+    border-radius: 10px;
+    border: none;
+}
+
+.search button {
+    width: 90px;
+    height: 30px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+}
+
+.search button:hover {
+    background-color: #b47b32;
+    cursor: pointer;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    display: inline-block;
+}
+
+li {
+    background-color:#e6c08c;
+    padding: 15px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 4px;
+    font-size: 20px;
+    max-width: 800px;
+    text-align: left;
+}
+
+li:hover {
+    background-color:#b47b32;
+    cursor: pointer;
+}
+
+/* Enhance the styling for museum list items */
+.museum-name {
+    font-weight: bold;
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.museum-details {
+    font-size: 16px;
+    margin: 2px 0;
+}
+
+.museum-link {
+    display: inline-block;
+    background-color: #b47b32;
+    color: white;
+    padding: 5px 10px;
+    margin-top: 12px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.museum-link:hover {
+    background-color: #8c5e24;
+}
+
+.loading, .no-results, .error {
+    text-align: center;
+    padding: 15px;
+}
+
+.error {
+    color: #ff5555;
+}
+
+.no-results {
+    color: #555;
+    font-style: italic;
+}
+
+/* Enhanced museum list item styles */
+.museum-details.description {
+    max-width: 600px;
+    font-style: italic;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+/* Additional responsive adjustments */
+@media (max-width: 768px) {
+    li {
+        max-width: 90%;
+    }
+    
+    h1 {
+        font-size: 60px;
+        padding: 8px;
+    }
+}
+
+/* Search mode toggle */
+.search-mode-container {
+    margin: 10px 0;
+}
+
+.search-mode-toggle {
+    display: inline-flex;
+    align-items: center;
+    background-color: #e6c08c;
+    padding: 5px 15px;
+    border-radius: 30px;
+}
+
+#search-mode-label {
+    margin-left: 10px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Toggle switch styling */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 24px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    transition: .4s;
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 16px;
+    width: 16px;
+    left: 4px;
+    bottom: 4px;
+    background-color: white;
+    transition: .4s;
+}
+
+input:checked + .slider {
+    background-color: #b47b32;
+}
+
+input:focus + .slider {
+    box-shadow: 0 0 1px #b47b32;
+}
+
+input:checked + .slider:before {
+    transform: translateX(26px);
+}
+
+.slider.round {
+    border-radius: 34px;
+}
+
+.slider.round:before {
+    border-radius: 50%;
+}
+
+/* Live API results styling */
+.live-result {
+    border-left: 4px solid #4CAF50;
+}
+
+.source-badge {
+    display: inline-block;
+    background-color: #ff9800;
+    color: white;
+    font-size: 12px;
+    border-radius: 10px;
+    padding: 2px 8px;
+    margin-left: 10px;
+    font-weight: normal;
+    vertical-align: middle;
+}
+
+.distance-badge {
+    display: inline-block;
+    background-color: #2196F3;
+    color: white;
+    font-size: 12px;
+    border-radius: 10px;
+    padding: 2px 8px;
+    margin-left: 5px;
+    font-weight: normal;
+    vertical-align: middle;
+}
+
+.result-count {
+    background-color: #e6c08c;
+    color: #333;
+    padding: 8px 15px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    text-align: left;
+}
+
+/* Additional styles for the expanded museum item */
+li.expanded {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.read-more {
+    color: #2196F3;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.read-more:hover {
+    text-decoration: underline;
+}
+
+.primary-details, .secondary-details {
+    margin: 10px 0;
+}
+
+.museum-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+/* Map link specific styling */
+.map-link {
+    background-color: #2196F3;
+}
+
+.map-link:hover {
+    background-color: #0b7dda;
+}
+
+/* Helper text for API fallback explanation */
+.helper-text {
+    font-size: 14px;
+    font-style: italic;
+    margin-top: 5px;
+    color: #555;
+}
