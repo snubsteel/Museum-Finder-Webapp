@@ -75,9 +75,4 @@ cd museum-finder-webapp
 ✅ Stale PR approvals are dismissed if new commits are added.  
 ✅ Force pushes and branch deletions are disabled.
 
-## Next Steps
-- [ ] Backend: Implement API endpoints for museum search and filtering.
-- [ ] Frontend: Develop UI and integrate API.
-- [ ] Database: Finalize schema and seed data.
-
 ---
